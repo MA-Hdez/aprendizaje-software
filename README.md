@@ -17,5 +17,5 @@ Ingeniería en Desarrollo de Software.
 
 ## Proyecto personal
 
-SaludAbierta: plataforma digital de educación
+Science, Art, and Philosophy: plataforma digital de educación
 y promoción de la salud.
